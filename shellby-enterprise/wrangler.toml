@@ -1,0 +1,12 @@
+name = "shellby-enterprise"
+compatibility_date = "2026-01-01"
+pages_build_output_dir = "."
+
+# Configure environment variables & secrets in Cloudflare Dashboard -> Pages -> Settings -> Environment variables
+# Required secrets for server-side verification:
+# - SUPABASE_URL
+# - SUPABASE_ANON_KEY
+# - SUPABASE_SERVICE_ROLE_KEY
+# - PAYPAL_CLIENT_ID
+# - PAYPAL_SECRET
+# - PAYPAL_MODE ("sandbox" or "live")

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#F1F5F9"/>
+  <rect x="48" y="318" width="544" height="16" rx="4" fill="#CBD5E1"/>
+  <!-- 8-Port Gigabit Network Switch -->
+  <rect x="110" y="180" width="420" height="82" rx="10" fill="#0B1F3A"/>
+  <rect x="128" y="196" width="384" height="50" rx="6" fill="#132D52"/>
+  <rect x="148" y="210" width="24" height="22" rx="3" fill="#0F172A" stroke="#1D4ED8" stroke-width="2"/>
+  <rect x="184" y="210" width="24" height="22" rx="3" fill="#0F172A" stroke="#1D4ED8" stroke-width="2"/>
+  <rect x="220" y="210" width="24" height="22" rx="3" fill="#0F172A" stroke="#1D4ED8" stroke-width="2"/>
+  <rect x="256" y="210" width="24" height="22" rx="3" fill="#0F172A" stroke="#1D4ED8" stroke-width="2"/>
+  <rect x="292" y="210" width="24" height="22" rx="3" fill="#0F172A" stroke="#1D4ED8" stroke-width="2"/>
+  <rect x="328" y="210" width="24" height="22" rx="3" fill="#0F172A" stroke="#1D4ED8" stroke-width="2"/>
+  <rect x="364" y="210" width="24" height="22" rx="3" fill="#0F172A" stroke="#D4AF37" stroke-width="2"/>
+  <rect x="400" y="210" width="24" height="22" rx="3" fill="#0F172A" stroke="#D4AF37" stroke-width="2"/>
+  <circle cx="460" cy="221" r="6" fill="#22C55E"/>
+  <circle cx="484" cy="221" r="6" fill="#D4AF37"/>
+  <!-- Cat6 Patch Cables -->
+  <path d="M160 180C160 120 240 100 320 100C400 100 440 130 440 180" stroke="#1D4ED8" stroke-width="10" stroke-linecap="round"/>
+  <path d="M196 180C196 135 256 122 316 122C376 122 412 142 412 180" stroke="#3B82F6" stroke-width="8" stroke-linecap="round"/>
+  <!-- Status & Gold Badge -->
+  <rect x="110" y="280" width="180" height="22" rx="6" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <rect x="122" y="288" width="84" height="6" rx="2" fill="#0B1F3A"/>
+  <rect x="216" y="288" width="58" height="6" rx="2" fill="#D4AF37"/>
+</svg>
