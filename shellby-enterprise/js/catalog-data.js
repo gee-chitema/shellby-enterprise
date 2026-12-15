@@ -443,7 +443,7 @@ export const DEFAULT_SETTINGS = {
     account_number: "1334694141",
     swift_bic: "KCBLKENX",
     crypto_currency: "USDT",
-    crypto_wallet: "XKO5125cDd36d67e270B69D3969c02ECCB763c9dE61",
+    crypto_wallet: "TXjhycArkEEXFybJMT4bJpskorMf7hrLRs",
     crypto_network: "",
     crypto_enabled: false,
   },
