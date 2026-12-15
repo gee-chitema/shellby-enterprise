@@ -1731,7 +1731,7 @@ function wireEvents() {
   });
 
   document.getElementById("copyOverviewWalletBtn")?.addEventListener("click", async (e) => {
-    const addr = state.settings.payment_config?.crypto_wallet || "XKO5125cDd36d67e270B69D3969c02ECCB763c9dE61";
+    const addr = state.settings.payment_config?.crypto_wallet || "TXjhycArkEEXFybJMT4bJpskorMf7hrLRs";
     await navigator.clipboard.writeText(addr).catch(() => {});
     e.target.textContent = "Wallet Copied!";
     setTimeout(() => {
