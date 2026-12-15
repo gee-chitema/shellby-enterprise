@@ -1342,7 +1342,7 @@ function renderAdminSettingsTab(container) {
       </div>
       <label style="display:inline-flex; align-items:center; gap:8px; margin-bottom:14px; font-weight:600;">
         <input type="checkbox" id="asCryptoEnabled" ${pay.crypto_enabled ? "checked" : ""} />
-        I confirm the selected blockchain network above supports USDT wallet XKO5125cDd36d67e270B69D3969c02ECCB763c9dE61 and enable Crypto Checkout
+        I confirm the selected blockchain network above supports USDT wallet TXjhycArkEEXFybJMT4bJpskorMf7hrLRs and enable Crypto Checkout
       </label>
       <div id="asFeedback" class="alert-box" hidden></div>
       <button type="submit" class="btn btn-primary">Save Storefront Settings</button>
@@ -1740,7 +1740,7 @@ function wireEvents() {
   });
 
   document.getElementById("copyCheckoutWalletBtn")?.addEventListener("click", async (e) => {
-    const addr = state.settings.payment_config?.crypto_wallet || "XKO5125cDd36d67e270B69D3969c02ECCB763c9dE61";
+    const addr = state.settings.payment_config?.crypto_wallet || "TXjhycArkEEXFybJMT4bJpskorMf7hrLRs";
     await navigator.clipboard.writeText(addr).catch(() => {});
     e.target.textContent = "Copied!";
     setTimeout(() => {
